@@ -1,0 +1,389 @@
+# Congenite Embriomorfogenetiche e Teratogenesi
+
+## Definizioni
+- **Malattia Genetica**
+  - Legata a difetti del patrimonio genetico
+  - Ereditarie e non ereditarie se gamete interessate
+  - Genomica (riguardano numero cromosomi)
+  - Cromosomica (riguardano struttura cromosomi)
+  - Alterazione sequenza codificante
+    - Delezioni
+    - Inserzioni
+    - Mut. puntiformi
+    - Espansioni di triplette
+    - Frameshift
+  - Mendeliane (signolo gene dom o rec, cromosomi sessuali)
+  - Non Mendeliane (geni mitocondriali, espansione di triplette)
+  - Malattia Congenita (presente già alla nascita, ereditarie o genetiche)
+  - Malattia da Imprinting
+  - Aploinsufficienza
+  - Mutazione può dare (Gain of Function, Loss of Function)
+
+## Teratogenesi da Agenti Infettivi
+- **T = Toxoplasma Gondii** (toxoplasmosi: ingestione di carni infette; graffito da ospite Gatto in cui si completa il ciclo riproduttivo)
+- **S = Sifilide** (prova morte intrauterina, danni neurologici)
+- **R = Rosolia** (tografurio: prematurità, ritardato sviluppo, ittero, anomalie genito-urinarie)
+- **O = Citomegalovirus** (microcefalia, microfalicia, basso peso alla nascita)
+- **C = Herpes Genitalis** (varicello-zoster: possibile attivazione e lesioni cutaneo-rettinie, infezioni localizzate)
+
+## Teratogenesi Nutrizionale e Metabolica
+- **Vitamina A** (carenze vitameriche)
+- **Alcol** (sindrome fetale-alcolica da iposviluppo, dismorfismi facciali, microftalmia, ipoplasia mandibolare, microcefalia, drocefalia, abuso di alcol, ritardo mentale)
+- **Fumo** (tossici volutuari, troppa carbossiemoglobina nei fumatori, mancata ox ai tessuti porta danno, nicotina -> +++++ secrezione adrenalinica, maggiore incidenza di prematurità, vasocostrizione compromette ox tessuti)
+- **Droghe** (acetaldeide, necessità di deidrogenasi -> se abuso non basta e si accumula)
+
+## Teratogenesi Iatrogena
+- **Talidomide** (amelia, meromelia, riduce angiogenesi)
+- **Tetracicline** (pericoli dopo 3°-4° mese, interferenza con sviluppo osseo e dentizione)
+- **ACE Inibitori** (sartani, antipertensivi, x alterazione pressione e perfusione organo)
+- **Anticoagulanti** (warfarin, epirina A, emorragie, malformazione vie oro-naso-faringee, sordità, ritardo mentale, dismorfismi facciali caratteristici, labiopalatoschisi, difetti SNC + ritardo mentale, difetti app. cardiovascolare, ipoplasia ossa craniche, microcefalia, morte embrione)
+- **Antistaminici** (vitamina A, rapporto dose-effetto)
+- **Anticonvulsivanti** (acido valproico, radiazioni)
+- **Cortisonici** (progestinici, estrogeni, attenzione a)
+
+## Embriologia
+- **1°-3° sett** (formazione blastocisti, annidazione nell'utero, proliferazione, formazione morula)
+- **4°-5° sett** (abbozzi arti, danni in questo periodo danno, amelia, meromelia)
+- **6°-7° sett** (sviluppo denti e palato, danni, palatoschisi, labioschisi)
+- **8° sett** (organi sessuali primari, sensibilità massima)
+- **3°-8° sett** (fase più sensibile, danni morfologici)
+- **Da 3° sett a 36°-38°** (organogenesi, migrazione, morte, proliferazione cell, blastogenesi, fase del tutto o nulla, emriogenesi, foglietti ben delineati, prima gemmazione degli organi, fetogenesi, processi di differenziazimento, agenesia, aplasia, atresia, disrafia, ectopia, distopia)
+- **Alterazioni portano a** (tetralogia Fallot, mancata chiusura dotto botallo, anencefalia, esencefalo, spina bifida, polidattilia, oligodattilia, sindattilia, agenesia di organi pari, atresia esofago)
+
+----------------------------------------------------
+----------------------------------------------------
+---------------------------------------------------- 
+
+# Congenite Embriomorfogenetiche e Teratogenesi
+
+## Teratogenesi da Agenti Infettivi
+- **T = Toxoplasma Gondii**
+  - **R = Rosolia (Toxoplasmosi)**
+  - **C = Cytomegalovirus**
+  - **H = Herpes Genitalis**
+  - **P = Parotite**
+  - **S = Sifilide**
+  - **I = Influenza**
+
+## Teratogenesi Nutrizionale e Metabolica
+- **Malformazioni cardiache, arti, cranio-facciali**
+- **Malformazioni abnorme di alcuni organi**
+- **Sindrome fetale-alcolica da iposviluppo**
+- **Dismorfismi facciali**
+- **Microcefalia**
+- **Ipoplasia mandibolare**
+- **Microcefalia**
+- **Ipoplasia polmonare**
+- **Iperinsulinemia trasferita al feto**
+- **Iperplasia isole Langerhans**
+- **Macrosomia fetale**
+- **Diabete persona in gravidanza**
+- **Abuso di alcol**
+- **Acetaldeide**
+- **Alcol**
+- **Fumo**
+- **Tossici voluttuari**
+- **Droghe**
+- **Nicotina**
+- **Vasoconstrizione compromette ox tessuti**
+- **Troppo carbossiemoglobina nei fumatori**
+- **Mancata ox ai tessuti porta danno**
+- **Necessità di dehidrogenasi -> se abuso non basta e si accumula**
+
+## Teratogenesi Iatrogena
+- **Tetraciclina**
+- **ACE Inibitori**
+- **Sartani**
+- **Antipertensivi**
+- **Warfarin**
+- **Eparina A**
+- **Emorragie**
+- **Anticoagulanti**
+- **Antistaminici**
+- **Acido valproico**
+- **Radiazioni**
+- **Cortisonici**
+- **Progestinici**
+- **Estrogeni**
+
+## Definizioni
+- **Malattia genetica**
+  - **Ereditaria e non ereditaria se gamete interessato**
+  - **Genomica riguardano numero cromosomi**
+  - **Cromosomica riguardano struttura cromosomi**
+  - **Alterazione sequenza codificante**
+    - **Delezioni**
+    - **Inserzioni**
+    - **Mut. puntiformi**
+    - **Espansioni di triplette**
+    - **Frameshift**
+  - **Mendeliane**
+    - **Signolo gene dom o rec**
+    - **Cromosomi sessuali**
+  - **Non mendeliane**
+    - **Geni mitocondriali**
+    - **Espansioni di triplette**
+
+## Embriologia
+- **Formazione blastocisti**
+- **Annidazione nell'utero**
+- **Proliferazione**
+- **Formazione morula**
+- **Abbozzi arti**
+- **Danni in questo periodo danni**
+  - **Amelia**
+  - **Meromelia**
+- **Sviluppo denti e palato**
+- **Danni**
+  - **Palatoschisi**
+  - **Labioschisi**
+- **Organi sessuali primari**
+- **Sensibilità massima**
+- **Fase più sensibile**
+  - **Prima fase tutto o nulla**
+- **Danni morfologici**
+- **Da 3° sett a 36°-38°**
+  - **Organogenesi**
+  - **Migrazione**
+  - **Morte**
+  - **Proliferazione cell**
+  - **Blastogenesi**
+  - **Fase del tutto o nulla**
+  - **Foglietti ben delineati**
+  - **Prima gemmazione degli organi**
+  - **Fetogenesi**
+  - **Processi di differenziazione**
+  - **Agenesia**
+  - **Aplasia**
+  - **Atresia**
+  - **Disrafia**
+  - **Ectopia**
+  - **Distopia**
+- **Alterazioni portano a**
+  - **Tetralogia Fallot**
+  - **Anencefalia**
+  - **Esoencefalo**
+  - **Spina bifida**
+  - **Polidattilia**
+  - **Oligodattilia**
+  - **Sindattilia**
+  - **Agenesia di organi pari (es. rene)**
+  - **Atresia esofago**
+
+
+  ---------------------------
+  ---------------------------
+  ---------------------------
+  # Congenite Embriomorfogenetiche e Teratogenesi
+
+## Teratogenesi da Agenti Infettivi
+- **T = Toxoplasma Gondii**
+  - Toxoplasmosi (ingestione di carni infette; graffio da gatto in cui si completa il ciclo riproduttivo): provoca morte intrauterina, danni neurologici
+- **R = Rosolia (Toxoparvirus)**
+  - Prematurità, ritardato sviluppo, ittero, anomalie genito-urinarie
+- **K = Herpes Genitalis**
+  - Infezione neonatale: microcefalia, microfalicia, basso peso alla nascita
+- **H = Citomegalovirus**
+  - Microcefalia, varicella-zoster: possibile settimana e epatolpatia, corte-retiniti, infezioni localizzate
+- **C = Cataratta**
+- **M = Microencefalìa**
+- **D = Disturbi SNC**
+- **A = Morte Intrauterina**
+- **B = Aborti**
+- **G = Anomalie Genitourinarie**
+- **I = Ittero**
+
+## Teratogenesi Nutrizionale e Metabolica
+- **Malformazioni Cardiache, Arti, Cranio-Facciali**
+  - Vitamina A
+  - Carenze Vitaminiche
+- **Sindrome Fetale-Alcolica da Iposviluppo**
+  - Dismorfismi Facciali
+  - Microcefalia
+  - Ipoplasia Mandibolare
+  - Microcefalia
+- **Macrosomia Fetale**
+  - Iperinsulinemia trasferita al feto
+  - Iperplasia Isole Langerhans
+  - Diabete Persona in Gravidanza
+- **Abuso di Alcol**
+  - Ipoinsulinaemia
+  - Iperinsulinemia
+  - Iperplasia isole Langerhans
+- **Teratogenicità Data da Alcol**
+  - Ipoinsulinaemia
+  - Iperinsulinemia
+  - Iperplasia isole Langerhans
+- **Fumo**
+  - Tossici Volutuari
+  - Nicotina
+  - Maggiore Incidenza di Prematurità
+  - Vasocostrizione Compromette Ossi Tessuti
+- **Drogahe**
+  - Acetaldeide
+  - Necesidad de Dehidrogenasi -> Se Abuso
+  - Non Basta E Si Accumula
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Antipertensivi**
+  - ACE Inibitori
+  - Sartani
+  - x Alterazione Pressione e Perfusion Organo
+- **Antistaminici**
+  - Acido Valproico
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Eparina A
+  - Emorragie
+  - Malformazione Vie Oro-Naso-Faringee
+  - Sordità
+  - Ritardo Mentale
+  - Dismorfismi Facciali Caratteristici
+  - Labiopalatoschisi
+  - Defetti SNC + Ritardo Mentale
+  - Defetti App. Cardiovascolare
+  - Ipoplasia Ossa Craniche
+  - Microcefalia
+  - Morta Embrione
+- **Anticoagulanti**
+  - Warfarin
+  - Epar
+

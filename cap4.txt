@@ -1,0 +1,212 @@
+
+
+
+PRODUZIONE DI ANTICORPI POLICLONALI
+Si parlerà ora della differenza tra siero policlonale e anticorpi monoclonali.
+12Segue un esempio di esperimento per introdurre il concetto (vedasi la figura sottostante).
+Se si inietta un antigene che presenta 4 epitopi (es. albumina umana) in un topo, di sicuro
+il suo sistema immunitario lo riconoscerà (in un organo linfatico secondario, in questo caso
+nella milza perché l’albumina è stata inoculata in vena); nella milza si troveranno linfociti B
+e T, macrofagi ecc. che monteranno una risposta immunitaria. Dopo aver inoculato
+l’antigene per la prima volta, si aspetta che passi 1 mese, per cui che tutta la risposta ci sia
+stata (attivazione, differenziazione in plasmacellule, liberazione di anticorpi, cellule della
+memoria, spegnimento di tutto). Questa prima volta avrà avuto luogo una risposta utile, ma
+molto più bassa rispetto a quella che seguirà la seconda inoculazione. Vengono quindi
+effettuati 2-3 cicli di inoculazione; dopo averli completati, con un prelievo di sangue del
+topo si troveranno sicuramente almeno 4 tipi di anticorpi (definiti 1, 2, 3, 4), diretti contro tutti
+gli epitopi presenti nell’antigene inoculato. È successo che nella milza del topo erano
+presenti almeno 4 linfociti B diversi, con un recettore diverso, ognuno diretto contro uno dei
+4 epitopi dell’antigene inoculato (specificità): ci sono almeno 4 linfociti a specificità diversa
+che sono stati attivati; la prima volta sono stati attivati, poi sono diventati cellule della
+memoria, e quindi anche la seconda/terza/quarta volta si sono riattivati.
+Siero policlonale: è il normale siero che si ottiene effettuando un prelievo di sangue dopo
+una risposta immunitaria; ovvero quello che nell’esperimento sopra descritto corrisponde al
+13siero contenente tutti gli anticorpi possibili diretti contro tutti gli epitopi. Si tratta quindi di un
+siero che contiene tutti gli anticorpi diretti contro gli epitopi presenti nell’antigene, il che
+significa che si avranno n anticorpi (4 nell’esperimento di esempio), ciascuno con una tasca
+di legame diversa. In un siero policlonale, cioè in cui è presente tutta la risposta possibile,
+si trovano tutti gli anticorpi possibili nella parte variabile, ma anche tutti i frammenti
+costanti possibili, perché ogni linfocita B, quando ha riconosciuto il proprio epitopo, può
+fare uno switch isotipico diverso (la stragrande maggioranza saranno IgG, ma non è detto).
+In ricerca si possono usare i sieri policlonali, mentre non sono adatti per fini terapeutici.
+N.B. La denominazione di singolo “anticorpo” policlonale è impropria, perché il siero
+policlonale è una miscela di anticorpi prodotti da diversi cloni di linfociti B, ciascuno specifico
+per un epitopo diverso dello stesso antigene. Un singolo anticorpo, invece, proviene da un
+solo clone di linfociti B e può riconoscere un solo epitopo specifico, quindi non può essere
+detto "policlonale". Il termine "policlonale" si riferisce alla varietà di cloni di linfociti B coinvolti
+nella risposta immunitaria, ciascuno producendo un anticorpo specifico. Tecnicamente un
+anticorpo policlonale non esiste come entità singola: esiste il siero che lo contiene.
+Friendly reminder: il siero è un liquido incoagulabile, ovvero ciò che rimane del sangue dopo
+aver allontanato gli elementi figurati e i fattori della coagulazione (fibrinogeno ecc.), mentre
+il plasma è la parte liquida del sangue che contiene ancora tutti i fattori; il sangue include
+naturalmente sia la componente cellulare solida che quella liquida.
+PRODUZIONE DI ANTICORPI MONOCLONALI
+Un siero monoclonale è invece un siero che contiene tutte molecole identiche, nelle
+tasche di legame e nel frammento costante; si chiama “monoclonale” perché deriva da un
+unico clone linfocitario.
+Riprendendo l’esperimento del topo, gli anticorpi ottenuti con il prelievo dopo X cicli di
+inoculazione sono dunque derivati da linfociti B (definiti 1, 2, 3, 4), presenti nella milza del
+topo, che hanno risposto avendo un recettore in membrana. Se ipoteticamente si riuscissero
+a prendere tutte le cellule della milza e separarle in tanti tubi diversi, si potrebbe ottenere
+per ciascun tubo una sola cellula e quindi un solo anticorpo prodotto.
+Quindi l'idea di produrre gli anticorpi monoclonali è la seguente: si ha una risposta
+immunitaria, magari dovuta a un vaccino, es. si è somministrato l'antigene di SARS-CoV-2,
+si è ottenuto che i linfociti hanno risposto ad esso; ciò che importa è però quello
+neutralizzante (tutti gli altri sono importanti, ma meno). Se si volesse sapere quale di questi
+è neutralizzante, si dovrebbe riuscire a separare il linfocita B che produce 1 da quello che
+produce 2, da 3 e da 4. Supponendo che quello neutralizzante sia 1, si coltiveranno solo i
+linfociti 1, facendo produrre loro solo quel tipo di anticorpo, generando così del siero
+iperimmune con solo l'anticorpo giusto.
+14Il problema principale che si aveva in
+passato è legato al fatto che si potevano
+prendere delle cellule della milza e
+tenerle in coltura, perché sono cellule che
+replicano (i linfociti B), ma non per
+sempre. Infatti, le cellule primarie, che
+siano prelevate dalla cute o dall’intestino
+ecc., possono replicarsi solo per un certo
+numero di volte, poi muoiono. Quindi, si
+poteva anche fare tutto il lavoro descritto
+sopra per trovare la cellula giusta, ma poi,
+dopo un mese, sarebbe morta. Invece, i
+vincitori del Nobel per la Medicina nel
+1984 (Jerne, Köhler, Milstein) hanno
+inventato un modo per ottenere e purificare gli anticorpi monoclonali, risolvendo questo
+problema.
+Si è detto come qualunque risposta immunitaria, soprattutto se indotta in un modello
+animale, richieda più richiami. Infatti, in una risposta primaria la produzione di anticorpi è
+limitata a un certo quantitativo, e solo nell’ultima parte della risposta i linfociti B hanno fatto
+switch isotipico (perché il T helper avrà prodotto le citochine giuste, comunicando a questi
+linfociti B di produrre IgG per diventare cellule della memoria); con la seconda, terza
+immunizzazione, la quantità di anticorpi che producono è però infinitamente maggiore.
+Quindi, se si vogliono produrre degli anticorpi, è ragionevole indurre più immunizzazioni.
+I sieri policlonali sono invece, come già accennato, molto utilizzati in ricerca, spesso anche
+in diagnostica. Dal momento che si ha bisogno del siero, proprio perché non lo si purifica
+per ottenere singoli anticorpi, solitamente non si ricava dal topo; quest’ultimo non sarebbe
+l’animale ideale, in quanto troppo piccolo per fornire quantità adeguate di sangue, il che
+limiterebbe la quantità di anticorpi disponibili. Al contrario, a tal scopo risultano adatti animali
+più grandi, come il coniglio per uso di ricerca, mentre per uso diagnostico vengono spesso
+utilizzati capre o cavalli, poiché possono fornire campioni di sangue sufficientemente
+voluminosi da garantire un’ampia produzione di siero policlonale, permettendo così di
+ottenere quantità significative di anticorpi per l’uso necessario. Lo scopo è in ogni caso
+immunizzare l'animale, in modo tale che le cellule della memoria che si inducono continuino
+a produrre anticorpi; senza uccidere l'animale, attraverso prelievi di sangue periodici, si
+preleva il siero contenente gli anticorpi.
+Köhler, Milstein e il meno noto Jerne hanno ideato un sistema per produrre gli anticorpi
+monoclonali, ovvero per ottenere infinite quantità, non limitate a quelle che un normale
+animale può produrre, dell’anticorpo di interesse.
+Come hanno fatto?
+15Sapevano che somministrando un antigene a un topo in più cicli, si ottengono
+plasmacellule che secernono gli anticorpi specifici diretti contro quell'antigene. Il problema
+di lavorare con le cellule primarie è però che muoiono. Quindi, hanno pensato di sfruttare la
+naturale capacità che altre cellule hanno, come quelle tumorali, di vivere per sempre. Le
+cellule tumorali per definizione perdono il controllo del ciclo cellulare e possono quindi
+replicarsi indefinitamente, dividendosi per sempre sia nel tempo che nello spazio. Le
+cellule normali di un tessuto possono invece replicarsi se non hanno cellule adiacenti in ogni
+direzione, e smettono di proliferare quando completano la rigenerazione di un tessuto. La
+scelta delle cellule da utilizzare è così ricaduta su un tumore derivante da un linfocita B
+(in modo che assomigliasse alla cellula che si vuole espandere).
+Se a questo punto si riuscisse a fondere una cellula di mieloma, tumore di derivazione
+plasmacellulare, con il linfocita B d’interesse, si otterrebbe un “ibridoma”, una cellula ibrida
+con le due caratteristiche ricercate:
+- Produce l’anticorpo specifico che deriva dalla plasmacellula normale scelta
+- È capace di vivere in coltura per sempre
+Tenendo questo ibridoma in coltura, esso continuerà a produrre anticorpi.
+Naturalmente, quando si inocula un antigene che presenta determinati epitopi, nella milza
+del topo non si avrà un singolo linfocita B che produce un solo anticorpo, ma una miscela di
+linfociti B attivati (plasmacellule), che hanno risposto a tutti i diversi epitopi. Quindi, non si
+ottiene subito un ibridoma puro, ma una miscela di tutti gli ibridomi possibili che
+riconoscono l’antigene di interesse e anche tutti quelli precedenti che sono venuti a contatto
+con il topo.
+Il primo problema è stato quindi risolto fondendo la cellula tumorale con il linfocita B (per
+renderlo capace di vivere per sempre). A questo punto, si è subito posto un secondo
+problema: come distinguere l'ibridoma d’interesse fra tutti quelli formati?
+16L'idea è partire da un topo immunizzato con l'antigene. I linfociti B nella sua milza hanno
+tre caratteristiche:
+- Sono Ig positivi (esprimono un anticorpo, quello d’interesse)
+- Sono mortali (vivono per circa 3 settimane in coltura)
+- Esprimono l'enzima HGPRT (ipoxantina-guanina fosforibosiltransferasi), coinvolto
+nella sintesi dei nucleotidi; quando le cellule devono replicare, hanno bisogno di
+prodursi i nucleotidi, e utilizzano una via di sintesi dei nucleotidi che sfrutta questo
+enzima
+L'idea geniale dei tre ricercatori è stata fondere questi linfociti B con una linea di mieloma
+con le seguenti caratteristiche:
+- Ig negative: sono derivati dalle plasmacellule, ma non producono il loro anticorpo,
+perché questa cellula dovrà essere fusa e altrimenti questo anticorpo si
+mescolerebbe già con quello d’interesse; quindi non esprimono anticorpi
+- Sono immortali, che è quello che si vuole ottenere nell’ibridoma
+- Non hanno l’enzima HGPRT, quindi queste cellule non sono capaci di prodursi
+nucleotidi da sole
+L'esperimento si svolge così:
+Si preleva la milza del topo e si spappola, in modo tale da liberare tutte le cellule che ci
+sono dentro, che conterranno linfociti B e T ecc. (tutto quello che c'è). Si mette questa
+poltiglia in presenza di polietilenglicole (PEG), una sostanza che fonde le membrane
+17plasmatiche, e di cellule di mieloma. Alla fine di un periodo di incubazione, nel tubo si
+otterranno una serie di situazioni diverse:
+- Cellule che non si sono fuse, quindi o linfociti B o cellule di mieloma
+- 3 tipi di fusione, perché il polietilenglicole non è specifico e può fondere:
+o B con B
+o B con cellule di mieloma
+o Cellule di mieloma con cellule di mieloma
+Si ottiene così una miscela eterogenea, che deve però essere selezionata, perché l’unica
+cellula d’interesse sarà quella che porta da un lato le caratteristiche del linfocita B (anticorpo
+specifico) e dall’altro la caratteristica “immortalità” della cellula tumorale; tutto il resto dovrà
+essere eliminato.
+A questo punto, si coltiva questa miscela in un terreno selettivo, detto HAT (ipoxantina-
+amminopterina-timidina).
+In questo schema si osservano le vie di sintesi che le cellule hanno per produrre i nucleotidi,
+necessari per svolgere la divisione cellulare. In realtà, le cellule normalmente utilizzano la
+via classica (de novo). Se però si coltivano le cellule in presenza di amminopterina (la A
+di HAT), questa via è inibita. La cellula non morirà necessariamente, perché ha ancora a
+disposizione le vie di salvataggio o recupero. Se si forniscono poi come substrato timidina
+(T) e ipoxantina (H), cioè gli elementi di base delle due vie di salvataggio, allora la cellula
+potrà comunque sintetizzare nucleotidi, a patto di avere l’enzima HGPRT (necessario per
+catalizzare le reazioni della seconda via di recupero a partire da ipoxantina).
+I linfociti B di partenza hanno questo enzima (sono HGPRT+), quindi pur coltivandoli in
+terreno HAT riusciranno a sopravvivere sfruttando le vie di recupero dei nucleotidi. Al
+contrario, nel terreno HAT muoiono tutte le cellule che non hanno l’enzima, ovvero le cellule
+di mieloma non fuse e quelle fuse mieloma-mieloma.
+Sia le cellule B non fuse che quelle fuse B-B, che pure sono inizialmente sopravvissute in
+quanto HGPRT+ (ma devono essere rimosse), sono tuttavia mortali. Se quindi si coltivano
+le cellule di partenza (ottenute dopo un periodo di incubazione in presenza di PEG) in
+18terreno HAT per più di 1 mese, moriranno tutte le cellule mortali e quelle HGPRT- (che non
+potendo usare la via di recupero non riescono a proliferare). Dopo 1 mese in coltura si
+ottengono soltanto gli ibridomi, ovvero quelle cellule derivate da un linfocita B (e quindi
+hanno la via di salvataggio e producono degli anticorpi) e da una cellula di mieloma (possono
+crescere per sempre).
+Quello che si ottiene dopo per coltivato in terreno HAT è però una miscela di ibridomi. Se si
+era partiti dal fatto di avere almeno 4 linfociti B, uno per epitopo, non si avrà ancora una
+miscela monoclonale, ma un liquido misto di ibridomi derivati dai linfociti denominati 1, 2,
+3, 4.
+Ottenute cellule immortali, che cresceranno per sempre, con le caratteristiche desiderate, a
+questo punto devono essere “monoclonate”, ovvero occorrerà separare tra di loro tutti i
+possibili linfociti B. In breve, si contano le cellule totali in coltura (es. 100 cellule) e si effettua
+una diluizione in modo da separarle in pozzetti. Esempio: si risospendono queste 100
+cellule in 200 microlitri, per poi mettere 1 microlitro in ogni pozzetto; si avranno sicuramente
+dei pozzetti vuoti e altri in cui c’è al massimo 1 cellula.
+Per riassumere, ecco come si producono gli anticorpi monoclonali:
+ Gli anticorpi monoclonali si producono immunizzando un animale, tipicamente un
+topo, perché il topo ha una milza piccola e quindi la necessità di gestire un numero
+di cellule ridotto. L'immunizzazione procede attraverso la somministrazione di
+antigene per più cicli, in modo tale da generare sicuramente una memoria importante.
+ A questo punto, la milza viene estratta, spappolata, e tutti i linfociti B presenti messi
+a contatto con una linea particolare di mieloma multiplo – linea particolare perché
+sono cellule di un tumore derivato da plasmacellule, ma che non esprimono anticorpi
+(perché non si vuole aumentare il numero di anticorpi presenti), e non esprimono
+l’HGPRT, un enzima chiave per la sintesi dei nucleotidi come via di salvataggio.
+ Le cellule della milza vengono messe a contatto con le cellule di mieloma in presenza
+di PEG, che è una sostanza che permette la fusione delle membrane. Quindi, i
+risultati della fusione sono: o cellule che non si sono fuse (perché la fusione non
+avviene al 100%), oppure ibridomi – cioè cellule derivate dalla fusione di due cellule,
+che possono essere uguali (il risultato sarà B-B o mieloma-mieloma), oppure un
+ibridoma vero (formato da un linfocita B e da un mieloma).
+ Come si fa a selezionare la cellula giusta? Si utilizza il terreno HAT, che ha
+l’amminopterina che blocca la via di sintesi dei nucleotidi classica; per sopravvivere
+all’amminopterina, anche in presenza di HGPRT, sono necessarie ipoxantina e
+timidina come substrati. Coltivando le cellule in terreno HAT, muoiono tutte quelle che
+non hanno la componente B, perché solo quest’ultima (tra le cellule impiegate
+nell’operazione) presenta l’HGPRT. I fusi B-B o i B da soli devono essere rimossi, ma
+non è un problema perché è sufficiente tenerli in coltura per 1 mese, ed essendo
+mortali moriranno.
+ Quindi mettendo in coltura gli ibridomi in terreno HAT e aspettando per 1 mese, si
+ottiene una miscela di tanti ibridomi capaci di produrre tanti anticorpi diversi.

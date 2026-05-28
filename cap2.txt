@@ -1,0 +1,134 @@
+TIPOLOGIE DI VACCINI
+Le tipologie di vaccini si sono evolute nel tempo con l’obiettivo da un lato di indurre la
+memoria immunologica, e dall’altro limitare i rischi correlati all’uso degli attenuanti, che
+possono riversare il fenotipo e diventare nuovamente patogeni.
+Se bastasse l’antigene che il virus usa per riconoscere la cellula bersaglio o le molecole di
+superficie per indurre una memoria, allora basterebbe quella proteina che si può purificare
+e inoculare, o si può sfruttare il DNA o l’RNA che codifica per quella proteina e trasferirla
+all’interno della cellula presentante l’antigene.
+Quando si sceglie se usare DNA o RNA? Lo scopo è trasformare una cellula presentante
+l’antigene con la proteina giusta affinché la cellula dendritica processi la proteina in peptidi,
+carichi i peptidi su MHC-II, attivi il linfocita T helper giusto, per avere una memoria
+immunologica. Il problema di trasferire il DNA, motivo per cui ci sono pochi vaccini a DNA al
+giorno d’oggi, è che, anche se conferisce stabilmente la capacità alla cellula dendritica di
+produrre quella proteina, quel DNA che si è dato sotto forma di plasmide si potrebbe
+integrarsi nel DNA della cellula ospite. Non si può controllare dove il plasmide si integra (si
+potrebbe integrare in un oncogene, in un tratto di DNA che codifica per una funzione
+vitale…), quindi si rischia con un vaccino di DNA che quel DNA sotto forma di plasmide in
+realtà vada a integrarsi in quello della cellula ospite.
+Se invece si usasse RNA messaggero che è codificato da questo plasmide, non è per niente
+stabile perché l’RNA messaggero può essere letto qualche volta e basta, pero è sufficiente
+perché la cellula dendritica che ha ricevuto il messaggero metta in superficie il peptide e
+scateni una risposta immunitaria che poi diventa memoria immunologica.
+5Un vaccino deve indurre una risposta immunitaria che ci difenda da un patogeno prima di
+incontrare il patogeno. Esistono due modi con cui si può immunizzare un soggetto, ovvero
+dare elementi del sistema immunitario tali da potersi difendere dal patogeno. In che modo
+possiamo rendere un soggetto già immune prima che esso incontri il patogeno? Esistono
+due tecniche di immunizzazione:
+1) immunizzazione passiva: si ha il trasferimento di
+anticorpi o di linfociti T citotossici da un soggetto che è
+immune ad un soggetto che non è immune;
+2) immunizzazione attiva: il sistema immunitario del
+soggetto risponde ad un antigene.
+Quando si fa immunizzazione passiva? Quando non si
+ha più tempo di vaccinare, se il soggetto ha contratto un
+determinato agente patogeno in quel momento non si
+potrebbe vaccinarlo perché ci vorrebbe una settimana
+per iniziare a rispondere e tre settimane per avere le
+cellule della memoria. L’immunizzazione passiva
+naturale è quella dalla madre al feto, cioè il passaggio
+delle IgG della memoria attraverso la barriera transplacentare, che offre al feto
+un’immunizzazione passiva.
+Si possono trasferire passivamente gli anticorpi. Trasferire linfociti T citotossici nell’uomo
+non è possibile, perché esprimono in membrana MHC-I e pertanto sono riconoscibili dal
+sistema immunitario del soggetto che li riceve come qualcosa di estraneo.
+I vaccini con microorganismi uccisi attivano
+la risposta umorale, cioè inducono la
+produzione di anticorpi. Questo viene
+fagocitato dalla cellula presentante l’antigene
+che lo presenta con quel tipo di attivazione
+blanda, in realtà è un linfocita Th0 che non ha
+mai visto il patogeno. Il linfocita Th0 riceve lo
+stimolo dal pallino bianco nell’immagine, uno
+stimolo debole lo induce successivamente a
+diventare Th2 che produce IL4 e IL5 che
+informano un linfocita B che deve diventare
+una plasmacellula e secernere anticorpi. Se
+utilizzo un microorganismo ucciso, quello che
+ottengo come risposta del sistema immunitario che riceve la vaccinazione è una risposta
+anticorpale.
+Invece, i vaccini vivi infettano di fatto
+l’organismo, non la cellula bersaglio. Sono in
+grado di attivare sia una risposta cellulo-
+mediata (linfocita T citotossico) sia una
+risposta umorale (anticorpi).
+6Ci sono vari tipi di vaccini, osservando il calendario delle vaccinazioni, che vengono inglobati
+in un’unica somministrazione, ad esempio l’esavalente che contiene gli antigeni di 6 diversi
+patogeni, il trivalente composto da morbillo, parotite e rosolia.
+IMMUNITA’ DI GREGGE
+Se in una popolazione più del 95% della popolazione è vaccinata o immune, allora anche il
+5% non vaccinato è protetto. Nell’immagine
+sopra si possono vedere soggetti sani, infetti e vaccinati. Nell’immagine a sinistra il pallino
+blu è infetto, tutti quelli che lo incontrano vengono infettati, quindi l’infezione si propagherà
+nella comunità in maniera direttamente proporzionale a quanti sono i soggetti sani e i
+soggetti vaccinati. A destra invece, si osserva una comunità in cui c’è l’immunità di gregge,
+cioè più del 95% della popolazione è vaccinata: una piccola frazione rimane non vaccinata
+perché è immunodepressa, ecc. Il soggetto infetto incontra tutti soggetti vaccinati, l’infezione
+virale non si propaga, quindi anche i pochi che non possono vaccinarsi sono protetti.
+L’immagine di fianco mette in relazione un farmaco
+qualunque (un chemioterapico) con una
+vaccinazione. Un chemioterapico ha una serie di
+effetti collaterali nell’immediato, però la percezione
+di benessere è estremamente elevata. I vaccini,
+invece, vengono somministrati quando si sta bene
+perché si vuole indurre una memoria
+immunologica, e può dare effetti collaterali ad
+esempio un dolore localizzato. La percezione di
+benessere permette di accettare degli eventi
+avversi.
+7Alcuni effetti collaterali dei vaccini sono frequenti ma poco gravi (febbre, dolore localizzato
+nel sito di iniezione). L’effetto collaterale grave è lo
+shock anafilattico, ma è piuttosto raro, perciò le
+vaccinazioni si fanno in ambiente protetto (bisogna
+aspettare 15 minuti in ambiente protetto.)
+C’è stato uno studio negli USA che ha messo in
+relazione nell’arco di tempo di 6 anni le morti per shock
+anafilattico in risposta ai vaccini o in risposta al cibo
+(noccioline americane). Le anafilassi da vaccini sono
+stati 5 in 6 anni, contro 300000 anafilassi e più di 600
+morti da cibo.
+La tabella di fianco mette in relazione gli effetti
+indesiderati del vaccino trivalente (morbillo, parotite,
+rosolia) e il morbillo in sé.
+Se si contraesse il morbillo, le complicanze sono con
+una frequenza più elevata di quello che può essere
+l’effetto indesiderato del vaccino. Anche gli effetti
+frequenti dei vaccini compaiono con una frequenza
+minore rispetto al morbillo. Gli effetti gravi sono rari
+(1:10000000).
+PANENCEFALITE SUBACUTA SCLEROSANTE (PESS)
+Dewin, un bambino australiano, ha contratto il morbillo a 9
+mesi (solitamente la vaccinazione viene eseguita nel primo
+anno d’età), non poteva ancora essere vaccinato. Aveva
+avuto un quadro piuttosto acuto, dopo aver superato il
+quadro stava benissimo. Poco dopo sviluppa panencefalite
+subacuta sclerosante (PESS), perché il virus del morbillo è
+capace di mettere in atto i meccanismi di immunoelusione,
+si localizza a livello del SNC. Fino a 9 anni stava bene,
+dopodichè diventa un vegetale. La frequenza è 1:100000.
+Nel 2017 si è registrato un caso di morbillo in Toscana,
+perché si è scesi sotto l’immunità di gregge quindi è raro ma
+possibile che in una comunità parta un focolaio, per questo è iniziata la campagna di
+sensibilizzazione contro i no vax.
+Ad un certo punto, si è iniziato a notare una certa correlazione tra i vaccini che si fanno
+intorno all’anno d’età e la diagnosi di autismo. La comunità scientifica ha fatto degli studi a
+livello mondiale per verificarne la veridicità.
+La metanalisi è un articolo che va ad analizzare i dati ottenuti da vari esperimenti nel mondo.
+Se viene fuori un dato dalla metanalisi, questo è sicuramente vero. E’ stata pubblicata una
+metanalisi nel 2014 che aveva come obiettivo di verificare se nel vaccino del morbillo ci
+fosse qualcosa che causasse autismo. Il risultato è stato negativo, non c’è niente che
+aumenti il rischio di autismo. Un lavoro uscito su Nature, usando una risonanza magnetica
+funzionale che è stata in grado di porre diagnosi di autismo a 6 mesi, mentre prima veniva
+8fatta intorno ai 15-18 mesi, ha dimostrato che non vi è correlazione tra vaccini e autismo
+dato che il vaccino viene fatto a 1 anno
+d’età.

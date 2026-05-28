@@ -1,0 +1,122 @@
+GLI ANTICORPI MONOCLONALI: COME SFRUTTARE LA
+SPECIFICITÀ DELL’IMMUNITÀ ADATTATIVA
+Nel corso di questa lezione si stanno dunque valutando le tre caratteristiche che rendono
+l'immunità adattativa più potente rispetto a quella innata. Una di queste è sicuramente la
+memoria, che l’uomo ha sfruttato ai propri fini nelle campagne di vaccinazione, il cui obiettivo
+è indurre una memoria immunologica prima che l'organismo incontri il patogeno.
+Passando al prossimo argomento, ci si concentrerà sulla specificità degli anticorpi e dei T-
+cell receptor, caratteristica garantita dalla porzione variabile del recettore. Quest’ultima non
+esiste infatti in natura, e l’organismo la genera casualmente per riuscire a legare
+virtualmente qualsiasi molecola. Solo il sistema immunitario ha la capacità di generare un
+repertorio di recettori così vasto da riconoscere qualunque cosa. L’uomo ha quindi imparato
+a sfruttare la capacità degli anticorpi di distinguere tra molecole microscopiche per varie
+finalità: ricerca, diagnostica, e recentemente anche trattamento e cura.
+In questa parte della lezione verranno affrontati due temi principali:
+ Il meccanismo degli anticorpi monoclonali e come i ricercatori che l'hanno scoperto
+hanno vinto il Nobel, perché ha rappresentato una svolta epocale
+ Come sono fatti e come funzionano
+Esiste dunque la possibilità di immunizzare un soggetto, sia esso un uomo durante una
+vaccinazione o un animale. Immunizzare significa rendere immune, cioè capace di
+difendersi da un determinato patogeno. Esistono due modalità di immunizzazione: quella
+attiva, in cui si stimola direttamente il sistema immunitario, e quella passiva, che prevede
+invece il trasferimento degli effettori. La differenza sostanziale tra le due è che
+l'immunizzazione attiva induce una memoria, che è ciò che si ricerca in un vaccino; nella
+passiva, invece, la memoria viene persa: ci si difende dall’infezione al momento, ma la volta
+successiva sarà necessario un nuovo trasferimento.
+9È già ben noto come un anticorpo sia un tetramero, costituito da due catene pesanti legate
+tra di loro da ponti disolfuro nella regione cerniera e da due catene leggere legate alle catene
+pesanti da ponti disolfuro. Se si tagliasse l'anticorpo a metà, si otterrebbero due parti
+speculari: le catene pesanti sono uguali tra di loro, così come le catene leggere.
+Funzionalmente, si distinguono due porzioni: il frammento costante, che media la funzione
+effettrice (attivazione del complemento, richiamo di fagociti ecc.), e la porzione variabile,
+che è quella che riconosce l'antigene. Ogni anticorpo così com’è in natura è bivalente, cioè
+capace di legare lo stesso epitopo della stessa molecola con entrambe le sue tasche di
+legame.
+TIPI DI EPITOPI E CROSS-REATTIVITÀ DI UN ANTICORPO
+Si è già definito un antigene come qualunque molecola che possa essere riconosciuta da
+un anticorpo. Gli anticorpi riconoscono l’antigene in forma nativa, così com’è in natura, e
+qualunque tipo di macromolecola. Di un antigene si distinguono vari epitopi, ovvero quelle
+porzioni dell’antigene che sporgono nello spazio. Questo risulta importante in uno dei
+meccanismi di immunoelusione, come la mutazione dell’emoagglutinina: le parti mutate
+sono quelle esposte, che fanno parte degli epitopi; la parte centrale, essendo nascosta alla
+natura, non può essere vista.
+10Riguardo agli epitopi, ne
+esistono invece di due tipi:
+lineari e conformazionali. Un
+epitopo lineare è costituito
+da una sequenza continua di
+amminoacidi. Sia che la
+proteina
+(antigene)
+si
+presenti in forma nativa sia
+che venga denaturata, come
+avviene durante il processo
+di bollitura, gli aminoacidi
+rimangono nello stesso
+ordine e l'anticorpo può
+continuare a riconoscere
+quell'epitopo.
+Con
+la
+bollitura, si distruggono tutti i
+legami che generano i ponti disolfuro e i legami interni delle alfa-eliche e dei beta-foglietti, e
+si ottiene un peptide lineare con tutti gli amminoacidi in fila (struttura primaria); in questo
+caso l’epitopo è mantenuto integro, perché non è variata la sequenza amminoacidica. Un
+epitopo conformazionale, invece, dipende dalla struttura tridimensionale della proteina:
+alcuni amminoacidi si presentano in sequenze lineari, ma intervallate da ripiegamenti interni
+che, se sciolti in un’unica successione amminoacidica, renderebbero distanti le posizioni
+degli amminoacidi precedentemente vicini nella conformazione nativa. Se questa struttura
+viene quindi denaturata, gli amminoacidi che compongono l'epitopo si allontanano tra loro e
+l'anticorpo non è più in grado di riconoscerli.
+Definizione: esistono due tipi di epitopi; quelli lineari, cioè costituiti da amminoacidi
+sequenziali nella proteina; e quelli conformazionali, cioè costituiti da amminoacidi distanti
+fra di loro, ma che diventano prossimi nella configurazione naturale.
+Questo aspetto non è di certo rilevante nell’ambito di una risposta immunitaria classica, ma
+è fondamentale quando si utilizzano gli anticorpi per altri scopi, per es. diagnostici. Si sono
+generati degli anticorpi contro un certo antigene: se si ricerca a fine diagnostico il legame
+tra essi e l’antigene in forma naturale, allora legheranno tutti; se viceversa la conformazione
+naturale non è mantenuta, gli epitopi lineari riconoscono, mentre quelli conformazionali no.
+11Si prenda ora l’esempio di due
+antigeni diversi, come quelli in
+figura (Antigene a e b). Quello a
+destra
+(Antigene
+b)
+è
+completamente diverso dall’altro
+(Antigene a, es. albumina); gli
+amminoacidi
+in
+sequenza
+primaria di questa proteina sono
+del tutto diversi rispetto a quelli
+dell’Antigene a, tranne 6-7
+amminoacidi
+che
+formano
+l’epitopo rosso, epitopo che
+risulta quindi identico nei due
+antigeni. Nello spazio, questi
+amminoacidi uguali generano lo
+stesso epitopo (che sia lineare o conformazionale non importa), che sarà quindi riconosciuto
+dal medesimo anticorpo (essendo la stessa molecola). Quando si studia l’azione di un
+anticorpo su una miscela di antigeni (come può essere il sangue periferico di un paziente),
+bisogna stare attenti che non ci sia cross-reattività tra l’epitopo che si sta cercando
+dell’antigene giusto e un’altra proteina casuale.
+Segue un esempio per spiegare meglio questo fenomeno: l’Antigene a potrebbe essere un
+antigene importante di un virus che dà malattia; per sapere se un soggetto è infettato da
+questo virus, o se ha risposto a un vaccino, si andrà a ricercare la presenza dell’anticorpo
+diretto contro l’Antigene a; se però si cerca questo antigene in una miscela che ne contiene
+anche molti altri (come qualunque fluido biologico), ed emerge un segnale che indica la
+presenza di un anticorpo diretto contro l’Antigene a, non si potrà dedurre automaticamente
+con certezza che sicuramente nella miscela sia presente l’antigene virale. Infatti, se
+quest’ultimo dà cross reattività con un’altra proteina, il segnale potrebbe essere dovuto al
+riconoscimento, da parte del medesimo anticorpo, di un epitopo di un’altra proteina diversa.
+Dunque, se si usano gli anticorpi a fini diagnostici, occorre essere certi che questo
+anticorpo riconosca un epitopo unico, che cioè non cross-reagisca con altre proteine; se lo
+fa (talvolta non è possibile avere proteine completamente pure), bisognerà mettersi nelle
+condizioni di capire se quello che si osserva è il legame dell’anticorpo all’Antigene a o b.
+Pertanto, in questi casi è importante evitare la cross-reattività, ossia il riconoscimento di
+epitopi uguali ma presenti in antigeni diversi. Se ciò accade, il test potrebbe rilevare un
+antigene diverso da quello che si sta cercando, generando risultati fuorvianti.

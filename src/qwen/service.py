@@ -1,5 +1,5 @@
 import tempfile
-from pathlib import Path, PurePath
+from pathlib import PurePath
 
 import torch
 from pdf2image import convert_from_path
@@ -7,44 +7,51 @@ from PIL import Image
 from transformers import (
     AutoProcessor,
     Qwen2_5_VLForConditionalGeneration,
+    Qwen2_5_VLProcessor,
     TorchAoConfig,
 )
 
 PATH = PurePath("input/test.pdf")
-PYTORCH_ENABLE_MPS_FALLBACK = 1
-quantization_config = TorchAoConfig("int4_weight_only", group_size=128)
-device = (
-    torch.device("mps") if torch.backends.mps.is_available() else torch.device("cpu")
-)
+
+quantization_config = TorchAoConfig(
+    "int8_weight_only",
+)  # int8_weight_only
 
 
 model = Qwen2_5_VLForConditionalGeneration.from_pretrained(
     "Qwen/Qwen2.5-VL-7B-Instruct",
-    torch_dtype=torch.float16,
-    device_map="cpu",
-    attn_implementation="sdpa",
+    torch_dtype=torch.bfloat16,
+    device_map="auto",
     quantization_config=quantization_config,
-).to(device)
-processor = AutoProcessor.from_pretrained("Qwen/Qwen2.5-VL-7B-Instruct")
+)
+processor: Qwen2_5_VLProcessor = AutoProcessor.from_pretrained(
+    "Qwen/Qwen2.5-VL-7B-Instruct",
+)
 
 print(type(processor))
 
 with tempfile.TemporaryDirectory() as path:
-    print(path)
-    images_from_path = convert_from_path(PATH, output_folder=path)
-
-    # This method will show image in any image viewer
-    images_from_path[0].show()
-
+    # images_from_path = convert_from_path(
+    #     PATH,
+    #     output_folder=path,
+    #     transparent=True,
+    #     dpi=75,
+    #     use_pdftocairo=True,
+    # )
+    # images_from_path[0].show()
+    image = Image.open("input/Screenshot from 2025-08-29 13-30-09.png")
     messages = [
         {
             "role": "user",
             "content": [
                 {
                     "type": "image",
-                    "url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/pipeline-cat-chonk.jpeg",
+                    "image": f"{image.filename}",
                 },
-                {"type": "text", "text": "Describe this image."},
+                {
+                    "type": "text",
+                    "text": "Convert this mind-map page to nested markdown. Not repeat header",
+                },
             ],
         },
     ]
@@ -55,12 +62,12 @@ with tempfile.TemporaryDirectory() as path:
         tokenize=True,
         return_dict=True,
         return_tensors="pt",
-    ).to(device)
+    ).to(model.device)
 
-    generated_ids = model.generate(**inputs, max_new_tokens=128)
+    generated_ids = model.generate(**inputs, max_new_tokens=1024)
     generated_ids_trimmed = [
         out_ids[len(in_ids) :]
-        for in_ids, out_ids in zip(inputs.input_ids, generated_ids)
+        for in_ids, out_ids in zip(inputs.input_ids, generated_ids, strict=False)
     ]
     output_text = processor.batch_decode(
         generated_ids_trimmed,
